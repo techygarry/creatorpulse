@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Technology",
+    "description": "Latest tech news and innovations",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com"
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com"
+      }
+    ]
+  },
+  {
+    "name": "AI & Machine Learning",
+    "description": "AI developments and ML trends",
+    "sources": [
+      {
+        "name": "AI News",
+        "url": "https://www.artificialintelligence-news.com"
+      }
+    ]
+  },
+  {
+    "name": "Business",
+    "description": "Business news and insights",
+    "sources": [
+      {
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com"
+      }
+    ]
+  },
+  {
+    "name": "Marketing",
+    "description": "Marketing strategies and trends",
+    "sources": [
+      {
+        "name": "Marketing Week",
+        "url": "https://www.marketingweek.com"
+      }
+    ]
+  }
+]
